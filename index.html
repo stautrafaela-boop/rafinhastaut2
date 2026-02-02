@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Céu de Forno — Pedidos de Tortas Salgadas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="branding">
+        <div class="logo">
+          <!-- texto + círculo estilo do cardápio -->
+          <div class="logo-circle">CÉU<br/><small>DE FORNO</small></div>
+        </div>
+        <div>
+          <h1 class="site-title">Céu de Forno</h1>
+          <p class="tagline">Valparaíso - SP • 14h às 18h (delivery e retirada)</p>
+        </div>
+      </div>
+      <div class="meta">
+        <p class="delivery-fee">Taxa de entrega: R$ 2,00</p>
+        <p class="social">@céu.de.forno</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="hero">
+      <h2>Bem-vindo ao Céu de Forno</h2>
+      <p>Só vendemos tortas salgadas — escolha a sua, selecione a quantidade e finalize o pedido.</p>
+      <p class="note-hours">Atendimento: 14h às 18h (delivery e retirada)</p>
+    </section>
+
+    <section class="menu" id="menu">
+      <h3>Cardápio</h3>
+      <div id="menu-grid" class="menu-grid">
+        <!-- Items injetados por script.js -->
+      </div>
+    </section>
+
+    <aside class="order-panel" id="order-panel">
+      <h3>Seu pedido</h3>
+      <div id="cart-list" class="cart-list">
+        <p class="empty">Nenhum item no pedido</p>
+      </div>
+
+      <div class="summary">
+        <div class="line"><span>Subtotal</span><span id="subtotal">R$ 0,00</span></div>
+        <div class="line delivery-line"><span>Taxa de entrega</span><span id="delivery-fee">R$ 0,00</span></div>
+        <div class="line total"><strong>Total</strong><strong id="total">R$ 0,00</strong></div>
+      </div>
+
+      <form id="order-form" class="order-form" onsubmit="return false;">
+        <label>
+          Nome
+          <input type="text" id="customer-name" required placeholder="Seu nome" />
+        </label>
+
+        <label>
+          Telefone
+          <input type="tel" id="customer-phone" placeholder="(xx) xxxxx-xxxx" />
+        </label>
+
+        <label>
+          Delivery ou Retirada
+          <select id="fulfillment">
+            <option value="delivery">Delivery</option>
+            <option value="pickup">Retirada</option>
+          </select>
+        </label>
+
+        <label class="address-field">
+          Endereço
+          <input type="text" id="address" placeholder="Rua, número, bairro" />
+        </label>
+
+        <label>
+          Complemento (opcional)
+          <input type="text" id="address-2" placeholder="Apto / Referência" />
+        </label>
+
+        <label>
+          Forma de pagamento
+          <select id="payment-method">
+            <option value="dinheiro">Dinheiro</option>
+            <option value="pix">Pix</option>
+            <option value="cartao">Cartão na entrega</option>
+          </select>
+        </label>
+
+        <div class="actions">
+          <button id="copy-whatsapp" type="button">Copiar mensagem</button>
+          <button id="mailto-button" type="button">Enviar por e-mail</button>
+          <button id="confirm-button" class="primary" type="button">Confirmar pedido</button>
+        </div
